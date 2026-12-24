@@ -1,0 +1,577 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Merry Christmas, My Babi 💗</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #fff0f5;
+  color: #88445f;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+section {
+  min-height: 100vh;
+  padding: 55px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(30px, 7vw, 45px);
+  margin-bottom: 20px;
+  color: #b94e78;
+}
+
+p {
+  line-height: 1.9;
+  font-size: 15px;
+}
+
+button {
+  border: none;
+  border-radius: 40px;
+  background: #e98cab;
+  color: white;
+  padding: 15px 30px;
+  margin-top: 25px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 5px 20px #e9b0c4;
+  transition: .3s;
+}
+
+button:active {
+  transform: scale(.94);
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* CHRISTMAS INTRO */
+
+#giftScreen {
+  background: linear-gradient(145deg, #ffe0eb, #fff7fa, #fbd1df);
+  overflow: hidden;
+}
+
+.subtitle {
+  letter-spacing: 3px;
+  font-size: 12px;
+  color: #c46d8c;
+  margin-bottom: 15px;
+}
+
+.intro-heart {
+  font-size: 55px;
+  animation: heartbeat 1.2s infinite;
+}
+
+@keyframes heartbeat {
+  50% { transform: scale(1.2); }
+}
+
+/* GIFT BOX */
+
+.gift {
+  font-size: 125px;
+  cursor: pointer;
+  margin: 30px 0;
+  animation: giftFloat 2s infinite ease-in-out;
+  filter: drop-shadow(0 10px 12px #d68aa7);
+}
+
+@keyframes giftFloat {
+  50% { transform: translateY(-15px) rotate(4deg); }
+}
+
+/* FLOWERS */
+
+#flowerScreen {
+  background: linear-gradient(160deg, #fff1f6, #ffd9e7);
+}
+
+.flower {
+  font-size: 100px;
+  animation: flowerFloat 2s infinite alternate;
+  filter: drop-shadow(0 5px 10px #e6a3bc);
+}
+
+@keyframes flowerFloat {
+  to { transform: translateY(-15px); }
+}
+
+.flower-text {
+  font-family: 'Great Vibes', cursive;
+  font-size: 40px;
+  color: #d46d95;
+  margin: 15px 0;
+}
+
+/* PHOTO SECTION */
+
+#photoScreen {
+  background: linear-gradient(#fff8fa, #ffeaf1);
+}
+
+.photo-frame {
+  background: white;
+  padding: 12px 12px 35px;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px #d9a1b5;
+  transform: rotate(-2deg);
+  max-width: 370px;
+  width: 90%;
+  margin: 25px auto;
+}
+
+.photo {
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.photo-caption {
+  font-family: 'Great Vibes', cursive;
+  font-size: 28px;
+  color: #c66b8c;
+  margin-top: 12px;
+}
+
+/* LETTER SECTION */
+
+#letterScreen {
+  background: linear-gradient(150deg, #ffe6ef, #fff7f9);
+  padding: 70px 20px;
+}
+
+.letter {
+  max-width: 520px;
+  width: 100%;
+  background: #fffdfb;
+  padding: 35px 25px;
+  border-radius: 8px;
+  text-align: left;
+  box-shadow: 0 8px 30px #dca9bb;
+  border: 1px solid #f4d4df;
+  position: relative;
+}
+
+.letter::before {
+  content: "💗";
+  position: absolute;
+  top: -25px;
+  right: 20px;
+  font-size: 40px;
+}
+
+.letter p {
+  margin-bottom: 17px;
+  font-size: 14px;
+  line-height: 2;
+  color: #795061;
+}
+
+.letter .greeting {
+  font-family: 'Great Vibes', cursive;
+  font-size: 34px;
+  color: #cf7295;
+}
+
+.signature {
+  text-align: right;
+  font-family: 'Great Vibes', cursive;
+  font-size: 27px;
+  color: #cf7295;
+  margin-top: 25px;
+}
+
+/* FINAL KISS */
+
+#finalScreen {
+  background: linear-gradient(145deg, #ffd9e6, #fff4f8);
+}
+
+.big-kiss {
+  font-size: 100px;
+  animation: heartbeat 1.2s infinite;
+}
+
+.final-message {
+  font-family: 'Great Vibes', cursive;
+  font-size: 45px;
+  color: #c55d85;
+}
+
+/* SNOW */
+
+.snow {
+  position: fixed;
+  top: -30px;
+  z-index: 10;
+  pointer-events: none;
+  color: white;
+  text-shadow: 0 0 5px #e7a9bf;
+  animation: snowfall linear forwards;
+}
+
+@keyframes snowfall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* FLOATING HEARTS */
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  z-index: 10;
+  pointer-events: none;
+  animation: heartFloat 6s linear forwards;
+}
+
+@keyframes heartFloat {
+  to {
+    transform: translateY(-110vh) rotate(30deg);
+    opacity: 0;
+  }
+}
+
+.footer {
+  font-size: 12px;
+  color: #bd7892;
+  margin-top: 35px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- 1. CHRISTMAS GIFT -->
+
+<section id="giftScreen">
+
+  <p class="subtitle">A LITTLE CHRISTMAS SURPRISE</p>
+
+  <div class="intro-heart">❤️</div>
+
+  <h1>Merry Christmas,<br>My Babi!</h1>
+
+  <p>
+    I prepared something special<br>
+    just for you, my love.
+  </p>
+
+  <div class="gift" onclick="openGift()">
+    🎁
+  </div>
+
+  <p>Touch your gift to open it, babi! 💗</p>
+
+  <p class="footer">Made with love, just for you.</p>
+
+</section>
+
+
+<!-- 2. PINK FLOWERS -->
+
+<section id="flowerScreen" class="hidden">
+
+  <p class="subtitle">SOMETHING SPECIAL FOR YOU</p>
+
+  <h1>Flowers for my pretty girl</h1>
+
+  <div class="flower">💐</div>
+
+  <div class="flower-text">
+    Pink lilies for you, my love.
+  </div>
+
+  <p>
+    If I could send you all the flowers
+    in the world, I would.
+    But today, these flowers are just
+    for my favorite girl. 🌷
+  </p>
+
+  <p style="margin-top:20px">
+    Sending you the warmest hug<br>
+    and sweetest kiss! 💋
+  </p>
+
+  <button onclick="showPhotos()">
+    Open another surprise 💗
+  </button>
+
+</section>
+
+
+<!-- 3. YOUR COUPLE PICTURE -->
+
+<section id="photoScreen" class="hidden">
+
+  <p class="subtitle">MY FAVORITE PERSON</p>
+
+  <h1>My Favorite Memory ❤️</h1>
+
+  <div class="photo-frame">
+
+    <!-- YOUR UPLOADED PHOTO -->
+    <img
+      src="couple.jpg"
+      alt="Our special memory"
+      class="photo"
+    >
+
+    <div class="photo-caption">
+      My favorite person. 💗
+    </div>
+
+  </div>
+
+  <p>
+    Every picture with you is a memory
+    I want to keep forever.
+  </p>
+
+  <p style="margin-top:15px">
+    I am so lucky to have you, babi. 🥹
+  </p>
+
+  <p style="margin-top:30px">
+    Keep scrolling, my love ↓
+  </p>
+
+</section>
+
+
+<!-- 4. CHRISTMAS LETTER -->
+
+<section id="letterScreen" class="hidden">
+
+  <p class="subtitle">A MESSAGE FROM MY HEART</p>
+
+  <h1>A Christmas Letter 💌</h1>
+
+  <div class="letter">
+
+    <p class="greeting">
+      To my sweetest babi,
+    </p>
+
+    <p>
+      <strong>Merry Christmas, babi! 💙</strong>
+    </p>
+
+    <p>
+      I just want to say how thankful I am to have
+      you in my life. You are one of the best gifts
+      I could ever ask for in my life.
+    </p>
+
+    <p>
+      Thank you for making my days happier and for
+      staying by my side even in our hardays.
+      Sorry for all disappointment and
+      misunderstanding the past few days bebi.
+    </p>
+
+    <p>
+      I hope this Christmas brings you so much
+      happiness, love, and blessings. Always
+      remember that you are loved and appreciated.
+    </p>
+
+    <p>
+      I may not give you everything you want,
+      but I promise to keep giving you my love
+      and care every day.
+    </p>
+
+    <p>
+      I love you so much, bebi. 💗
+    </p>
+
+    <div class="signature">
+      Forever yours,<br>
+      Your loving person ❤️
+    </div>
+
+  </div>
+
+  <p style="margin-top:35px">
+    Thank you for being my Christmas gift. 🎄
+  </p>
+
+  <button onclick="showFinal()">
+    One last surprise, babi 💋
+  </button>
+
+</section>
+
+
+<!-- 5. FINAL KISS -->
+
+<section id="finalScreen" class="hidden">
+
+  <p class="subtitle">UNTIL OUR NEXT CHRISTMAS</p>
+
+  <div class="big-kiss">💋</div>
+
+  <div class="final-message">
+    I love you forever!
+  </div>
+
+  <h1 style="margin-top:20px">
+    Merry Christmas, Babi! ❤️
+  </h1>
+
+  <p>
+    You will always have a special place
+    in my heart.
+  </p>
+
+  <p style="margin-top:20px">
+    143, my love! 💗
+  </p>
+
+  <p class="footer">
+    End of your surprise, but never the end of my love.
+  </p>
+
+</section>
+
+
+<script>
+
+// OPEN THE GIFT
+function openGift() {
+
+  document.getElementById("giftScreen")
+    .classList.add("hidden");
+
+  document.getElementById("flowerScreen")
+    .classList.remove("hidden");
+
+  window.scrollTo(0, 0);
+
+  createHearts();
+}
+
+
+// SHOW PHOTO AND LETTER
+function showPhotos() {
+
+  document.getElementById("flowerScreen")
+    .classList.add("hidden");
+
+  document.getElementById("photoScreen")
+    .classList.remove("hidden");
+
+  document.getElementById("letterScreen")
+    .classList.remove("hidden");
+
+  window.scrollTo(0, 0);
+
+}
+
+
+// FINAL SURPRISE
+function showFinal() {
+
+  document.getElementById("finalScreen")
+    .classList.remove("hidden");
+
+  window.scrollTo({
+    top: document.body.scrollHeight,
+    behavior: "smooth"
+  });
+
+  createHearts();
+
+}
+
+
+// CHRISTMAS SNOW
+setInterval(function() {
+
+  const snow = document.createElement("div");
+
+  snow.className = "snow";
+  snow.innerHTML = "❄";
+
+  snow.style.left = Math.random() * 100 + "vw";
+  snow.style.fontSize = (10 + Math.random() * 15) + "px";
+  snow.style.animationDuration = (4 + Math.random() * 5) + "s";
+
+  document.body.appendChild(snow);
+
+  setTimeout(function() {
+    snow.remove();
+  }, 9000);
+
+}, 400);
+
+
+// FLOATING HEARTS
+function createHearts() {
+
+  const symbols = ["💗", "💕", "❤️", "💖", "💘"];
+
+  for (let i = 0; i < 15; i++) {
+
+    setTimeout(function() {
+
+      const heart = document.createElement("div");
+
+      heart.className = "heart";
+      heart.innerHTML =
+        symbols[Math.floor(Math.random() * symbols.length)];
+
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = (15 + Math.random() * 25) + "px";
+      heart.style.animationDuration = (4 + Math.random() * 3) + "s";
+
+      document.body.appendChild(heart);
+
+      setTimeout(function() {
+        heart.remove();
+      }, 7000);
+
+    }, i * 150);
+
+  }
+
+}
+
+</script>
+
+</body>
+</html>
